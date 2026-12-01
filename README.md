@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** |kavin krishna | **Reg. No.:** | 26002598|
+| **Name:** |B Sri Harivarshan | **Reg. No.:** | 26018662|
 |---|---|---|---|
 | **Date:** | 01/12/2026| **Batch / Section:** | |
 
